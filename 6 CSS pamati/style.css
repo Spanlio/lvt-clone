@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+*{
+    font-family: "Quicksand", sans-serif;
+    margin: 0;
+    text-decoration: none;
+}
+
+nav{
+    background: #024280;
+    padding: 30px;
+}
+
+nav ul{
+    margin: 0 auto;/* ar šo centrē bloka elementus */
+    text-align: center;
+}
+
+nav ul li{
+    background: #eee;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    color: #333;
+    list-style-type: none;
+    display: inline;
+}
+
+nav ul li:hover{
+    /* uzliekot peles kursoru uz elementu, tas mainās */
+    background: #333;
+    color: #eee;
+}
+
+header{
+    width: 100%;
+    height: 80vh;
+    background-image: url('images/bg.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+main{
+    background: #cee3ff;
+    padding: 32px;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+
+h1{
+    background: #024280;
+    color: #eee;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 24pt;
+    text-align: center;
+    font-weight: 400;
+}
+
+article{
+    background: #fff;
+    min-height: 200px;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 20px;
+
+}
+
+article img{
+    float: left;
+    height: 200px;
+    margin-right: 20px;
+}
+
+
+
+article h2{
+    color: #024280;
+    margin-bottom: 10px;
+}
+
+article p{
+    text-align: justify;
+}
+
+.btn{
+    background: #024280;
+    color: #eee;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    font-size: 14pt;
+    text-align: center;
+    display: block;
+}
+
+.btn:hover{
+    background: #333;
+    letter-spacing: 1px;
+}
+
+footer{
+    background-color: #024280;
+    padding: 32px;
+    color:#fff;
+    text-align: center;
+}
+
+
+/* otrs fails */
+
+
+.container-horizon{
+    max-width: 1900px;
+    max-height: 400px;
+    display: flex;
+    justify-content: center !important;
+    margin: 10px;
+}
+
+.container-horizon h1{
+    text-align: center;
+}
+
+.container-horizon article img {
+    padding: 5px !important;
+    max-width: 400px;
+    margin: 0 auto !important;
+}
+
+.header-no-img{
+    width: 100%;
+    height: 1vh;
+    background-image: none !important;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* trešais fails */
+
+main div article iframe{
+    display: block;
+    border-radius: 20px;
+    text-align: right !important;
+    justify-content: flex-end;
+}
+
+.special-needs{
+    display: block;
+    border-radius: 20px;
+    text-align: right !important;
+    justify-content: flex-end;
+}
